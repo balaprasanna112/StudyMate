@@ -1,0 +1,28 @@
+# Core UI
+streamlit
+
+# Environment & Validation
+python-dotenv
+pydantic
+
+# LangChain & RAG
+langchain
+langchain-community
+langchain-google-genai
+langchain-huggingface
+langchain-chroma
+langgraph
+langsmith
+
+# Multi-Agent System
+crewai
+
+# Vector Database & Embeddings
+chromadb
+sentence-transformers
+
+# PDF Processing
+pypdf
+
+# Testing
+pytest

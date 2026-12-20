@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "skills": {
+    "langsmith-custom-apps": {
+      "source": "langchain-ai/langsmith-skills",
+      "sourceType": "github",
+      "skillPath": "config/skills/langsmith-custom-apps/SKILL.md",
+      "computedHash": "5b18232965146ca77ad17cb59a46bb426d78d8ee8a3296eee42defe0543d9a4a"
+    },
+    "langsmith-dataset": {
+      "source": "langchain-ai/langsmith-skills",
+      "sourceType": "github",
+      "skillPath": "config/skills/langsmith-dataset/SKILL.md",
+      "computedHash": "984eb5cc56e052bde2608a92e07fdcb354b05a3736adae2009b9b1ddd0d67487"
+    },
+    "langsmith-evaluator": {
+      "source": "langchain-ai/langsmith-skills",
+      "sourceType": "github",
+      "skillPath": "config/skills/langsmith-evaluator/SKILL.md",
+      "computedHash": "6e04a1075438ec9f0f217e60de4e870c143bde79f510c12b28faa7c0570dcd95"
+    },
+    "langsmith-experiment-diagnosis": {
+      "source": "langchain-ai/langsmith-skills",
+      "sourceType": "github",
+      "skillPath": "config/skills/langsmith-experiment-diagnosis/SKILL.md",
+      "computedHash": "87ab06edc11934344c1215366ba32d0721f15880a11313567d2ddc1bf6dfeec3"
+    },
+    "langsmith-graph-evaluator": {
+      "source": "langchain-ai/langsmith-skills",
+      "sourceType": "github",
+      "skillPath": "config/skills/langsmith-graph-evaluator/SKILL.md",
+      "computedHash": "02cb46046fa8d9305493b29c3d8ea2ed1ccca7117bce4a34d63b7f0be1d624ca"
+    },
+    "langsmith-online-eval-engineering": {
+      "source": "langchain-ai/langsmith-skills",
+      "sourceType": "github",
+      "skillPath": "config/skills/langsmith-online-eval-engineering/SKILL.md",
+      "computedHash": "fb2753aeb085f8a07c45bb0b5309d742a60c899287180c4f8ea6639b26ddc32f"
+    },
+    "langsmith-trace": {
+      "source": "langchain-ai/langsmith-skills",
+      "sourceType": "github",
+      "skillPath": "config/skills/langsmith-trace/SKILL.md",
+      "computedHash": "1f762ace112b6802bbf99c86773c6bbb873a533ccdb77e146a773c8184d1bb06"
+    }
+  }
+}
