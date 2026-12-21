@@ -1,6 +1,3 @@
-# StudyMate
-An AI-powered PDF Study Assistant built with Python, LangChain, LangGraph, and CrewAI. It uses Retrieval-Augmented Generation (RAG) to answer questions from uploaded documents, generate interactive quizzes, and create structured study guides, with LangSmith for monitoring and tracing.
-
 # 🎓 StudyMate – AI-Powered Intelligent Study Assistant
 
 > 🚀 **Upload your study materials. 💬 Ask questions. 🧠 Generate quizzes. 📚 Create intelligent study guides.**
@@ -416,4 +413,4 @@ Some possible improvements to make StudyMate more powerful include:
 💻 Interests: Generative AI | Python | Agentic AI | RAG | AI Application Development
 
 🐙 GitHub: [@balaprasanna112](https://github.com/balaprasanna112)
-    
+
